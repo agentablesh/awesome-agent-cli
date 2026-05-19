@@ -164,6 +164,7 @@ DuckDB (listed under Structured Data) also serves as a powerful analytical datab
 
 | Tool | Description |
 |------|-------------|
+| [agenttrace](https://github.com/luoyuctl/agenttrace) | Reads local AI coding agent session logs across Claude Code, Codex CLI, Gemini CLI, Aider, Cursor exports, and more; TUI plus `--overview -f json`/Markdown/HTML reports make cost, token, latency, and failure triage scriptable. |
 | [ollama](https://github.com/ollama/ollama) | Run LLMs locally. `ollama run model "prompt"` with `--format json` for structured output. OpenAI-compatible API. No API keys, no network required. |
 
 ---
