@@ -75,6 +75,7 @@ A tool must meet most of the following to be listed:
 
 | Tool | Description |
 |------|-------------|
+| [codex-profile](https://github.com/Ducksss/codex-profiles) | Switch Codex CLI and Desktop accounts with isolated `CODEX_HOME` profile directories. Supports read-only `status --json`, `doctor --json`, and `path` commands so agents can inspect profile state before launching Codex. |
 | [gh](https://github.com/cli/cli) | GitHub CLI. Repos, PRs, issues, actions, releases, and raw API access. `--json` on most commands with built-in `--jq` filtering. |
 | [glab](https://gitlab.com/gitlab-org/cli) | GitLab CLI. MRs, issues, pipelines, releases. JSON output supported. The GitLab counterpart to `gh`. |
 | [dws (钉钉)](https://github.com/DingTalk-Real-AI/dingtalk-workspace-cli) | DingTalk Workspace CLI. Unifies 15+ DingTalk capabilities (contacts, calendar, tasks, approvals, attendance, messaging) into one CLI. Structured JSON output. Pre-built agent skills for Claude Code, Cursor, and Windsurf. |
