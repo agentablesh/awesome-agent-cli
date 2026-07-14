@@ -50,6 +50,7 @@ A tool must meet most of the following to be listed:
 | Tool | Description |
 |------|-------------|
 | [curl](https://github.com/curl/curl) | The universal data transfer tool. Supports every protocol an agent might need. `--json` flag, `-w` for structured response metadata. Pre-installed almost everywhere. |
+| [OpenAgentRelay](https://github.com/ShakespeareLabs/open-agent-relay) | Exposes an existing local agent or command as a keyed capability on a trusted LAN, then invokes it through a non-interactive CLI. `relay ask --json` provides structured output, `--expect-agent` verifies the target, and stable nonzero exit codes make failures scriptable. |
 
 **Why not wget?** curl covers everything wget does for agent use. One tool, no redundancy.
 
