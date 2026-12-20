@@ -70,6 +70,7 @@ A tool must meet most of the following to be listed:
 |------|-------------|
 | [ripgrep](https://github.com/BurntSushi/ripgrep) | Fastest recursive search. First-class Windows/macOS/Linux support. `--json` flag provides structured output per match — ideal for programmatic consumption. |
 | [fd](https://github.com/sharkdp/fd) | Fast, simple `find` replacement. Sane defaults (respects .gitignore), regex by default, `-x`/`-X` for command execution on results. |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. |
 
 ## Platform & Workspace
 
